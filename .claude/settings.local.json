@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_context7_context7__resolve-library-id",
+      "mcp__plugin_context7_context7__query-docs",
+      "Bash(if not exist agenttools mkdir agenttools)",
+      "Bash(if not exist agentdiscovery mkdir agentdiscovery)",
+      "Bash(if not exist agentcore mkdir agentcore)",
+      "Bash(if not exist mcp-servers mkdir mcp-servers)",
+      "Bash(if not exist skills mkdir skills)",
+      "Bash(if not exist workspacegenerated mkdir workspacegenerated)",
+      "Bash(if not exist workspacetemp mkdir workspacetemp)",
+      "Bash(python:*)",
+      "Bash(D:/Anaconda/envs/ai12/python.exe:*)",
+      "Bash(dir:*)",
+      "Bash(PYTHONIOENCODING=utf-8 /d/Anaconda/envs/ai12/python.exe:*)"
+    ]
+  }
+}

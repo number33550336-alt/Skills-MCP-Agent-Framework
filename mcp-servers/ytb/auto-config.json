@@ -1,0 +1,13 @@
+{
+  "_comment": "此文件由 MCP Scanner 自动生成，请勿手动编辑",
+  "name": "ytb",
+  "type": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "youtube-video-summarizer-mcp"
+  ],
+  "env": {},
+  "description": "YouTube video summarizer - Summarizes YouTube videos only with captions via MCP",
+  "source": "custom"
+}

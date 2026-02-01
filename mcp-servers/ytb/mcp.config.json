@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "type": "stdio",
+  "command": "npx",
+  "args": ["-y", "youtube-video-summarizer-mcp"],
+  "description": "YouTube video summarizer - Summarizes YouTube videos only with captions via MCP"
+}

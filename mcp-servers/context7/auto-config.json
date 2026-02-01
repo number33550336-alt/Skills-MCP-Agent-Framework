@@ -1,0 +1,11 @@
+{
+  "_comment": "此文件由 MCP Scanner 自动生成，请勿手动编辑",
+  "name": "context7",
+  "type": "http",
+  "url": "https://mcp.context7.com/mcp",
+  "headers": {
+    "CONTEXT7_API_KEY": "ctx7sk-cb5717ac-0b95-42f0-8fe9-3ea9f78ea9b6"
+  },
+  "description": "Context7 - Documentation search and code examples via HTTP MCP server",
+  "source": "custom"
+}
